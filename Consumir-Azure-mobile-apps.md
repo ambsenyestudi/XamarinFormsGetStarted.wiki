@@ -11,7 +11,7 @@ Para poder usar el packete nuget que nos emos descargado de forma correcta tenem
 ## Inicicalizar Azure Mobile Client en el proyecto Android
 En el caso de android vamos al archivo MainActivity.cs
 
-    protectedoverridevoidOnCreate(Bundle bundle)
+    protected override void OnCreate(Bundle bundle)
     {
         ...
         base.OnCreate(bundle);
@@ -21,7 +21,8 @@ En el caso de android vamos al archivo MainActivity.cs
 
 ## Inicicalizar Azure Mobile Client en el proyecto IOS
 En el caso de IOS vamos al App Delegate
-    publicoverrideboolFinishedLaunching(UIApplication app,NSDictionary options)
+
+    public override bool FinishedLaunching(UIApplication app,NSDictionary options)
     {
      
         Microsoft.WindowsAzure.MobileServices.CurrentPlatform.Init();
