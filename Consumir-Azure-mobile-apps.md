@@ -8,10 +8,10 @@ Para ello busamos Microsoft.Azure.Mobile.Client en nuestro gestor de paquetes nu
 ## Inicialicar los proyectos nativos
 En el caso de android
 
-    `protectedoverridevoidOnCreate(Bundle bundle)
+    protectedoverridevoidOnCreate(Bundle bundle)
     {
         base.OnCreate(bundle);
         Microsoft.WindowsAzure.MobileServices.CurrentPlatform.Init();
-    }`
+    }
 
 En el caso de IOS
