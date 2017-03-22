@@ -10,8 +10,8 @@ En el caso de android
 
     `protectedoverridevoidOnCreate(Bundle bundle)
     {
-    base.OnCreate(bundle);
-    Microsoft.WindowsAzure.MobileServices.CurrentPlatform.Init();
-}`
+        base.OnCreate(bundle);
+        Microsoft.WindowsAzure.MobileServices.CurrentPlatform.Init();
+    }`
 
 En el caso de IOS
